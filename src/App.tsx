@@ -6,8 +6,7 @@ import { ScrollScrubVideo, EndingVideoStill } from './components/ScrollScrubVide
 import { ArtistNote } from './components/ArtistNote';
 import { useReducedMotion } from './hooks/useReducedMotion';
 
-const WEDDING_CLIP_SRC = '/assets/aistudio/Woman_embracing_man_at_wedding_f0f1abb0_62725d6f.mp4';
-
+const WEDDING_CLIP_SRC = `${import.meta.env.BASE_URL}assets/aistudio/Woman_embracing_man_at_wedding_f0f1abb0_62725d6f.mp4`;
 const CONFESSION_LINES = [
   "I didn't want to begin with a lie.",
   'There is something you need to know.',
