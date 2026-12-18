@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-display: "Cormorant Garamond", Georgia, serif;
+  --font-serif-body: "Lora", Georgia, serif;
+  --font-handwritten: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-serif-body);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Gentle pulsing aura around the shadow's hand in The Dilemma */
+@keyframes shadow-hand-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.85;
+  }
+}
+
+/* Soft breathing glow in The Ending */
+@keyframes golden-aura-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.95;
+  }
+}
+
+/* Gentle scroll cue float on the Opening screen */
+@keyframes scroll-cue-float {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(6px);
+    opacity: 1;
+  }
+}
+
+.animate-shadow-pulse {
+  animation: shadow-hand-pulse 3.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-golden-breathe {
+  animation: golden-aura-breathe 5.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-scroll-float {
+  animation: scroll-cue-float 2.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-shadow-pulse,
+  .animate-golden-breathe,
+  .animate-scroll-float {
+    animation: none;
+  }
+}

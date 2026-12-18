@@ -1,0 +1,6 @@
+{
+  "name": "Lost in Love",
+  "description": "An interactive creative response to Mira Nair's Monsoon Wedding, tracing Aditi's journey from secret entanglement through honest confession to golden freedom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
